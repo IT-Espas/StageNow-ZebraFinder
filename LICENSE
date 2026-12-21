@@ -1,0 +1,106 @@
+ESPAS Internal Software License (EISL-1.0)
+Version 1.0 – 21. Dezember 2026
+Anwendungsbereich: ZebraFinder.v2
+
+Copyright (c) 2026 ESPAS
+Alle Rechte vorbehalten / All rights reserved.
+
+1. ANWENDUNGSBEREICH
+
+Diese Lizenz gilt für die von ESPAS zur Verfügung gestellten eigenen
+Bestandteile von ZebraFinder.v2, einschliesslich Quellcode, kompilierter
+Anwendungen (APK), Konfigurationsdateien und Dokumentation, soweit diese
+nicht ausdrücklich einer anderen Lizenz unterliegen.
+
+2. NUTZUNGSRECHTE
+
+ESPAS gestattet autorisierten Mitarbeitenden und ausdrücklich beauftragten
+Dienstleistenden die Installation und Nutzung der Software ausschliesslich
+für interne betriebliche Zwecke von ESPAS auf hierfür freigegebenen
+Geräten und Systemen.
+
+Autorisierte IT-Mitarbeitende und entsprechend beauftragte Dienstleistende
+dürfen die Software im Rahmen ihrer Aufgaben für ESPAS vervielfältigen,
+prüfen, warten, verändern, weiterentwickeln und intern bereitstellen. Der
+Zugriff auf das Entwicklungsrepository bedarf einer gesonderten Freigabe.
+
+Die Nutzungsrechte sind auf den genannten Zweck beschränkt und dürfen
+nicht ohne vorherige schriftliche Genehmigung von ESPAS auf Dritte
+übertragen werden.
+
+3. ÖFFENTLICHES DEPLOYMENT-REPOSITORY
+
+Die öffentliche Bereitstellung von APK-Dateien und zugehörigen Materialien
+im Repository stagenow-zebrafinder dient dem autorisierten Deployment
+und der Aktualisierung der Software über Zebra StageNow oder andere von
+ESPAS freigegebene Verfahren.
+
+ESPAS darf die Software zu diesem Zweck öffentlich hosten und den Download
+technisch ermöglichen. Die öffentliche Erreichbarkeit oder der Besitz
+einer Kopie begründet für sich allein keine Erlaubnis zur externen
+Installation, Nutzung, Veränderung oder Weiterverbreitung.
+
+Rechte, die sich aus den Nutzungsbedingungen der Hosting-Plattform ergeben
+(z. B. das Anzeigen und Forken innerhalb von GitHub), bleiben unberührt.
+
+4. BESCHRÄNKUNGEN
+
+Ohne vorherige schriftliche Genehmigung von ESPAS ist es insbesondere
+nicht gestattet:
+
+- die Software ausserhalb des autorisierten ESPAS-Einsatzbereichs zu
+  installieren, zu betreiben oder wirtschaftlich zu verwerten;
+- die Software oder Teile davon an nicht autorisierte Dritte
+  weiterzugeben, zu verkaufen, zu vermieten oder unterzulizenzieren;
+- nicht öffentliche Quellcodes, Konfigurationen oder sonstige vertrauliche
+  Projektinformationen offenzulegen oder zu veröffentlichen;
+- die Software unautorisiert zu verändern, zu dekompilieren oder zu
+  analysieren, soweit solche Handlungen nicht gesetzlich erlaubt sind;
+- Urheberrechts-, Lizenz- oder Herkunftshinweise zu entfernen.
+
+Zwingende gesetzliche Rechte und Ausnahmen bleiben ausdrücklich unberührt.
+
+5. DRITTANBIETERKOMPONENTEN UND MARKEN
+
+Bestandteile von Drittanbietern unterliegen ihren jeweiligen
+Lizenzbedingungen. Diese Lizenz schränkt die daraus gewährten Rechte
+nicht ein und ersetzt keine vorgeschriebenen Lizenz- oder
+Urheberrechtshinweise.
+
+Die Verwendung von Drittanbieter- und Produktnamen beinhaltet keine
+Übertragung von Markenrechten und keine Aussage über eine Verbindung
+oder Zusammenarbeit mit dem jeweiligen Markeninhaber.
+
+6. GEWÄHRLEISTUNG UND HAFTUNG
+
+Die Software wird im vorhandenen Zustand ("AS IS") bereitgestellt.
+Soweit gesetzlich zulässig und nicht ausdrücklich anders vereinbart,
+übernimmt ESPAS keine Gewähr für Fehlerfreiheit, Verfügbarkeit,
+Datengenauigkeit oder Eignung für einen bestimmten Zweck. Insbesondere
+wird nicht garantiert, dass ein verlorenes Gerät gefunden werden kann.
+
+Soweit gesetzlich zulässig, ist die Haftung von ESPAS und den an der
+Entwicklung beteiligten Personen für Schäden im Zusammenhang mit der
+Software ausgeschlossen. Die Haftung für vorsätzliches oder grobfahrlässiges
+Verhalten sowie jede andere gesetzlich zwingende Haftung bleiben unberührt.
+
+7. BEENDIGUNG DER NUTZUNGSBERECHTIGUNG
+
+Die Nutzungsberechtigung endet, wenn die betreffende Autorisierung
+entfällt oder die Nutzung nicht mehr dem erlaubten Zweck entspricht.
+Nicht mehr autorisierte Personen haben die Nutzung einzustellen;
+gesetzliche Aufbewahrungspflichten und Weisungen von ESPAS bleiben
+vorbehalten.
+
+8. ANWENDBARES RECHT
+
+Soweit zulässig, gilt schweizerisches Recht. Zwingende gesetzliche
+Bestimmungen bleiben vorbehalten. Sollte eine einzelne Bestimmung dieser
+Lizenz unwirksam sein, bleiben die übrigen Bestimmungen davon unberührt,
+soweit gesetzlich zulässig.
+
+9. RECHTEVORBEHALT
+
+Alle nicht ausdrücklich gewährten Rechte bleiben vorbehalten.
+Diese Lizenz ist keine Open-Source-Lizenz. Weitergehende Rechte bedürfen
+der ausdrücklichen schriftlichen Genehmigung von ESPAS.
