@@ -24,4 +24,16 @@ Der Quellcode von ZebraFinder ist nicht Bestandteil dieses Repositories.
 
 ZebraFinder ist proprietäre Software für den internen Einsatz bei ESPAS. Eine externe Nutzung, Weitergabe oder Bereitstellung ist nicht gestattet.
 
-Siehe LICENSE.txt.
+## License
+
+Copyright (c) 2026 ESPAS.
+All rights reserved.
+
+This software is licensed under the
+ESPAS Internal Software License (EISL-1.0).
+
+For authorized internal ESPAS use only.
+Public availability does not constitute
+permission for external use or distribution.
+
+See [LICENSE](LICENSE) for details.
