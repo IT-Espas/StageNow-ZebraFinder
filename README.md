@@ -8,7 +8,7 @@ Dieses Repository wird ausschließlich für die Bereitstellung der signierten Ze
 
 - Zebrafinder.apk
 - CHANGELOG.md
-- LICENSE.txt
+- LICENSE
 
 ## Verwendung
 
