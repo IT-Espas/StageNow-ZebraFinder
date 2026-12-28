@@ -1,6 +1,6 @@
 {
   "versionCode": 4,
-  "sha256": "fc40531b6a6ce52516b8469a451a39ed300408ba5464ccda6433b3ec95153330",
+  "sha256": "ceefea709736d2d8005c4d8f1798614694fa034d295994e969ad4e4bd9d3e400",
   "changelog": "Verbesserte APK-Signaturprüfung",
   "versionName": "1.3"
 }
