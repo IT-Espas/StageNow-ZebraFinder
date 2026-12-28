@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "sha256": "f7cc4254eff163d55acd347a7e9097d0875a57b49ea7601f5d963aeb32476c49",
-  "changelog": "FileProvider und Update-Installation korrigiert",
-  "versionName": "1.4"
+  "versionCode": 6,
+  "sha256": "6f28541bc9d6711e3a43454065d6bc31c4e6729d397f14484e5c4b085819524d",
+  "changelog": "Optimierte Update-Downloads ohne APK-Cache-Konflikte",
+  "versionName": "1.5"
 }
