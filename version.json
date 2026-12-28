@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "sha256": "a5029cbadc5af9b398f2829e91369da24b9334731c8976143227e4456c5d6670",
-  "changelog": "Erster ZebraFinder Selbstupdate-Test",
-  "versionName": "1.2"
+  "versionCode": 4,
+  "sha256": "fc40531b6a6ce52516b8469a451a39ed300408ba5464ccda6433b3ec95153330",
+  "changelog": "Verbesserte APK-Signaturprüfung",
+  "versionName": "1.3"
 }
